@@ -1,16 +1,16 @@
-Welcome to the DevSprint for PyCon India 2021!
+## Welcome to the DevSprint for PyCon India 2021!
 
 Projects:
 
 | Project Name | Repo Link | Issues Link | Project Mentor |
 | --- | --- | --- | --- |
-| Edualgo Academy | ... | ... | Abhijit Tripathy |
-| NumPy | ... | ... | Melissa Weber Mendonça |
-| JIO_fiber_API | ... | ... | Shreyas Kapale |
-| 101Loop | ... | ... | Sumit Singh |
-| SymPy | ... | ... | Nikhil Maan |
-| ScanAPI | ... | ... | Pradhvan Bisht |
-| Varnam Project (Part of Indic Project) | ... | ... | Subin Siby |
-| browser-history | ... | ... | Samyak Sarnayak |
-| ELEKTRA | ... | ... | Akshat Khanna |
-| OpenEdx | ... | ... | Farhaan |
+| Edualgo Academy | [Repo](https://github.com/edualgo/eduAlgo) | [Issues](https://github.com/edualgo/eduAlgo/issues) | Abhijit Tripathy |
+| NumPy | [Repo](https://github.com/numpy/numpy) | [Issues](https://github.com/numpy/numpy) | Melissa Weber Mendonça |
+| JIO_fiber_API | [Repo](https://github.com/shreyaskapale/JioFiber-API) | [Issues](https://github.com/shreyaskapale/JioFiber-API) | Shreyas Kapale |
+| 101Loop | [Repo](https://github.com/101Loop/drf-user) | [Issues](https://github.com/101Loop/drf-user/issues) | Sumit Singh |
+| SymPy | [Repo](https://github.com/sympy/sympy) | [Issues](https://github.com/sympy/sympy/issues) | Nikhil Maan |
+| ScanAPI | [Repo](https://github.com/scanapi) | [Issues](https://github.com/orgs/scanapi/projects/9?add_cards_query=is%3Aopen) | Pradhvan Bisht |
+| Varnam Project (Part of Indic Project) | [Repo](https://github.com/varnamproject) | [Issues](https://github.com/orgs/varnamproject/projects/1) | Subin Siby |
+| browser-history | [Repo](https://github.com/pesos/browser-history/) | [Issues](https://github.com/pesos/browser-history/issues) | Samyak Sarnayak |
+| ELEKTRA | [Repo](https://github.com/khannakshat7/Elektra) | [Issues](https://github.com/khannakshat7/Elektra/issues) | Akshat Khanna |
+| OpenEdx | [Repo](https://github.com/edx) | [Issues](https://openedx.atlassian.net) | Farhaan |
