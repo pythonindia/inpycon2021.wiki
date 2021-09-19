@@ -4,15 +4,13 @@ Projects:
 
 | Project Name | Repo Link | Issues Link | Project Mentor |
 | --- | --- | --- | --- |
-| Edualgo Academy | ... | ... | ... |
-| NumPy | ... | ... | ... |
-| JIO_fiber_API | ... | ... | ... |
-| 101Loop | ... | ... | ... |
-| SymPy | ... | ... | ... |
-| ScanAPI | ... | ... | ... |
-| Varnam Project (Part of Indic Project) | ... | ... | ... |
-| browser-history | ... | ... | ... |
-| ELEKTRA | ... | ... | ... |
-| OpenEdx | ... | ... | ... |
-
-
+| Edualgo Academy | ... | ... | Abhijit Tripathy |
+| NumPy | ... | ... | Melissa Weber Mendonça |
+| JIO_fiber_API | ... | ... | Shreyas Kapale |
+| 101Loop | ... | ... | Sumit Singh |
+| SymPy | ... | ... | Nikhil Maan |
+| ScanAPI | ... | ... | Pradhvan Bisht |
+| Varnam Project (Part of Indic Project) | ... | ... | Subin Siby |
+| browser-history | ... | ... | Samyak Sarnayak |
+| ELEKTRA | ... | ... | Akshat Khanna |
+| OpenEdx | ... | ... | Farhaan |
