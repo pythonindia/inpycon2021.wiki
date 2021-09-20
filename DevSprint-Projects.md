@@ -14,3 +14,4 @@ Projects:
 | browser-history | [Repo](https://github.com/pesos/browser-history/) | [Issues](https://github.com/pesos/browser-history/issues) | Samyak Sarnayak |
 | ELEKTRA | [Repo](https://github.com/khannakshat7/Elektra) | [Issues](https://github.com/khannakshat7/Elektra/issues) | Akshat Khanna |
 | OpenEdx | [Repo](https://github.com/edx) | [Issues](https://openedx.atlassian.net) | Farhaan |
+| VirtualVerse | [Repo](https://gitlab.com/artur-scholz/virtualverse) | [Issues](https://gitlab.com/artur-scholz/virtualverse) | Artur Scholz(Available during 16:30 to 17:30 IST) |
