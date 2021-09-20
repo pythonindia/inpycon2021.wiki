@@ -2,14 +2,14 @@
 
 Projects:
 
-| Project Name | Repo Link | Issues Link | Project Mentor |
+| Project Name | Repo/Wiki Link | Issues Link | Project Mentor |
 | --- | --- | --- | --- |
 | Edualgo Academy | [Repo](https://github.com/edualgo/eduAlgo) | [Issues](https://github.com/edualgo/eduAlgo/issues) | Abhijit Tripathy |
 | NumPy | [Repo](https://github.com/numpy/numpy) | [Issues](https://github.com/numpy/numpy) | Melissa Weber Mendonça |
 | JIO_fiber_API | [Repo](https://github.com/shreyaskapale/JioFiber-API) | [Issues](https://github.com/shreyaskapale/JioFiber-API) | Shreyas Kapale |
 | 101Loop | [Repo](https://github.com/101Loop/drf-user) | [Issues](https://github.com/101Loop/drf-user/issues) | Sumit Singh |
 | SymPy | [Repo](https://github.com/sympy/sympy) | [Issues](https://github.com/sympy/sympy/issues) | Nikhil Maan |
-| ScanAPI | [Repo/Wiki](https://github.com/scanapi/scanapi/wiki/Mentored-Sprints-at-PyCon-India-2021) | [Issues](https://github.com/orgs/scanapi/projects/9?add_cards_query=is%3Aopen) | Pradhvan Bisht |
+| ScanAPI | [Wiki](https://github.com/scanapi/scanapi/wiki/Mentored-Sprints-at-PyCon-India-2021) | [Issues](https://github.com/orgs/scanapi/projects/9?add_cards_query=is%3Aopen) | Pradhvan Bisht |
 | Varnam Project (Part of Indic Project) | [Repo](https://github.com/varnamproject) | [Issues](https://github.com/orgs/varnamproject/projects/1) | Subin Siby |
 | browser-history | [Repo](https://github.com/pesos/browser-history/) | [Issues](https://github.com/pesos/browser-history/issues) | Samyak Sarnayak |
 | ELEKTRA | [Repo](https://github.com/khannakshat7/Elektra) | [Issues](https://github.com/khannakshat7/Elektra/issues) | Akshat Khanna |
